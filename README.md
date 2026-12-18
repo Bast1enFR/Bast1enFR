@@ -10,7 +10,7 @@
 
 I'm a software developer, mostly in **C# / .NET**. I like system logic and backend work, and I spend my free time modding games.
 
-- 🤖 **Right now** I'm exploring what AI can really do for a developer. I build real projects with it and see how far it goes. [Dizerto](https://github.com/Bast1enFR/Dizerto) is the first result.
+- 🤖 **Right now** I'm exploring what AI can really do for a developer. I build real projects with it and see how far it goes. [Dizertoo](https://github.com/Bast1enFR/Dizertoo) is the first result.
 - 🎮 **Still learning game dev.** I'm not there yet, but I keep at it.
 - 🛠️ **FiveM modding** is where I learned a lot: Lua, UI, and making things that real players use.
 - 🎯 **Goal:** bring my C# experience to my own standalone games.
@@ -20,10 +20,10 @@ I'm a software developer, mostly in **C# / .NET**. I like system logic and backe
 <table>
   <tr>
     <td width="55%">
-      <a href="https://github.com/Bast1enFR/Dizerto"><img src="https://raw.githubusercontent.com/Bast1enFR/Dizerto/main/docs/hero.jpg" alt="Dizerto" /></a>
+      <a href="https://github.com/Bast1enFR/Dizertoo"><img src="https://raw.githubusercontent.com/Bast1enFR/Dizertoo/main/docs/hero.jpg" alt="Dizertoo" /></a>
     </td>
     <td width="45%" valign="top">
-      <h3>🎵 <a href="https://github.com/Bast1enFR/Dizerto">Dizerto</a></h3>
+      <h3>🎵 <a href="https://github.com/Bast1enFR/Dizertoo">Dizertoo</a></h3>
       A Windows music player for Deezer. The background is a live WebGL scene that dances to the music. It also has synced lyrics, karaoke and a mini player.<br/><br/>
       Built with the help of AI (Claude) as an experiment, to find out what a dev and an AI can ship together.<br/><br/>
       <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
